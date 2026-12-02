@@ -24,7 +24,7 @@ I'm a **Software Engineering student at TUIT** (class of 2028), interested in bu
 
 <div align="center">
 
-![Development Skills](https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github,vscode,linux&theme=dark)
+![Development Skills](https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github,vscode,excel&theme=dark)
 
 **Backend:** Python · FastAPI · JavaScript
 
