@@ -62,11 +62,18 @@ I'm a **Software Engineering student at TUIT** (class of 2028), interested in bu
 
 <div align="center">
 
-<a href="https://github.com/Anvarbek05?tab=overview#user-activity-overview">
-  <img src="./assets/contributions-panel.svg" width="98%" alt="Open official GitHub contributions overview" />
-</a>
+### Contributions &amp; Coding Momentum
+
+<a href="https://github.com/Anvarbek05?tab=overview#user-activity-overview"><img src="./assets/contributions-panel.svg" width="98%" alt="View real contribution calendar on GitHub" /></a>
+
+<a href="https://github.com/Anvarbek05/nexuz/commits/main"><img alt="Nexuz last commit" src="https://img.shields.io/github/last-commit/Anvarbek05/nexuz?style=for-the-badge&label=NEXUZ%20UPDATED&color=248AF0&labelColor=0B1B30" /></a>
+<a href="https://github.com/Anvarbek05/sql_project-1/commits/main"><img alt="SQL project last commit" src="https://img.shields.io/github/last-commit/Anvarbek05/sql_project-1?style=for-the-badge&label=SQL%20UPDATED&color=248AF0&labelColor=0B1B30" /></a>
+<a href="https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard/commits/main"><img alt="Power BI project last commit" src="https://img.shields.io/github/last-commit/Anvarbek05/Online-Professional-Courses-Dashboard?style=for-the-badge&label=POWER%20BI%20UPDATED&color=248AF0&labelColor=0B1B30" /></a>
 
 </div>
+
+> **Contribution animation:** A daily GitHub Action is configured to generate a dark navy/electric blue snake animation from my real contribution calendar. [View the animation workflow](https://github.com/Anvarbek05/Anvarbek05/actions/workflows/snake.yml). The animation will be added here once the first SVG has been generated successfully.
+
 
 ---
 
