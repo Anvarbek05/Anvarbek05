@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Anvarbek — Software Engineering and Data Analytics</title>
+<desc id="desc">Dark navy developer banner with electric blue accents, a terminal window and a technology-inspired geometric grid.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071225"/><stop offset=".55" stop-color="#0B1E39"/><stop offset="1" stop-color="#06101F"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1378F2"/><stop offset="1" stop-color="#59D7FF"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#1178FF" stop-opacity=".23"/><stop offset="1" stop-color="#1178FF" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#5DA7FF" stroke-opacity=".085"/></pattern>
+<clipPath id="clip"><rect width="1200" height="360" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="360" fill="url(#bg)"/>
+<rect width="1200" height="360" fill="url(#grid)"/>
+<circle cx="940" cy="145" r="340" fill="url(#glow)"/>
+<circle cx="1090" cy="20" r="230" fill="none" stroke="#2B8BFF" stroke-opacity=".13" stroke-width="1.5"/>
+<circle cx="1090" cy="20" r="170" fill="none" stroke="#5FD5FF" stroke-opacity=".12"/>
+<path d="M0 0H1200" stroke="url(#line)" stroke-width="6"/>
+<rect x="64" y="63" width="6" height="48" rx="3" fill="#29A9FF"/>
+<text x="90" y="83" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4" fill="#62D4FF" font-weight="bold">DEVELOPER PORTFOLIO</text>
+<text x="64" y="170" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="bold" fill="#F2F8FF">ANVARBEK<tspan fill="#42B9FF">.</tspan></text>
+<text x="66" y="215" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#B6CEE8">Software Engineering  <tspan fill="#2B9BFF">/</tspan>  Data Analytics</text>
+<path d="M66 240H590" stroke="#245A8F" stroke-width="1"/>
+<text x="66" y="278" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#66D9FF">&gt; build • analyze • improve<tspan fill="#F2F8FF">_</tspan></text>
+<rect x="725" y="72" width="415" height="219" rx="14" fill="#081427" stroke="#2C6FA9" stroke-opacity=".8" stroke-width="1.5"/>
+<path d="M725 86Q725 72 739 72H1126Q1140 72 1140 86V111H725Z" fill="#122B4A"/>
+<circle cx="748" cy="92" r="5" fill="#F27A82"/><circle cx="768" cy="92" r="5" fill="#F7C96A"/><circle cx="788" cy="92" r="5" fill="#65D6A3"/>
+<text x="933" y="97" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#8DB9E4">anvarbek@github:~</text>
+<text x="753" y="149" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#5CD2FF">$ whoami</text>
+<text x="753" y="178" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#E5F2FF">Software Engineering Student</text>
+<text x="753" y="214" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#5CD2FF">$ stack --focus</text>
+<text x="753" y="244" font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#D2E8FF">Python · SQL · Power BI</text>
+<rect x="753" y="261" width="11" height="3" fill="#59D7FF"/>
+<path d="M0 359H1200" stroke="#157CE8" stroke-opacity=".65" stroke-width="2"/>
+</g></svg>
