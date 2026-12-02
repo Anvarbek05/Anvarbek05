@@ -19,6 +19,12 @@
 
 ---
 
+<div align="center">
+
+<img src="./assets/developer-id.svg" width="720" alt="Anvarbek developer ID card" />
+
+</div>
+
 ## 👨‍💻 About Me
 
 - 🎓 Software Engineering student at **TUIT** (expected graduation: **2028**).
@@ -43,45 +49,23 @@
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
+
+<a href="https://github.com/Anvarbek05/nexuz"><img src="./assets/nexuz-card.svg" alt="Nexuz project" width="49%" /></a>
+<a href="https://github.com/Anvarbek05/sql_project-1"><img src="./assets/sql-card.svg" alt="Retail Sales SQL Analysis" width="49%" /></a>
+
+<a href="https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard"><img src="./assets/courses-card.svg" alt="Online Professional Courses Power BI Dashboard" width="98%" /></a>
+
+</div>
 
 ### 🔤 [Nexuz](https://github.com/Anvarbek05/nexuz)
-
-A multilingual web application with PDF utilities and an Uzbek alphabet converter. Features a **FastAPI** backend, a web frontend, and Uzbek, Russian, and English interfaces.
-
-**Stack:** Python · FastAPI · JavaScript · HTML/CSS
-
-[**Source code**](https://github.com/Anvarbek05/nexuz) · [**Live website**](https://nexuz-vtcb.onrender.com)
-
-</td>
-<td width="50%" valign="top">
+Multilingual PDF utilities and Uzbek alphabet converter built with **Python, FastAPI and JavaScript**. [Live website](https://nexuz-vtcb.onrender.com).
 
 ### 🛒 [Retail Sales SQL Analysis](https://github.com/Anvarbek05/sql_project-1)
-
-Exploratory analysis of retail sales data using SQL queries to clean records, examine transactions, identify sales trends, and answer business questions.
-
-**Stack:** SQL · PostgreSQL · Data Analysis
-
-[**Explore SQL queries**](https://github.com/Anvarbek05/sql_project-1)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+SQL project covering **data cleaning, exploratory analysis and business queries** with PostgreSQL.
 
 ### 📊 [Online Professional Courses Dashboard](https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard)
-
-A Power BI dashboard for exploring student enrollments, course popularity, quiz outcomes, and payment metrics, with interactive filters and DAX measures.
-
-**Stack:** Power BI · DAX · Power Query · Data Modeling
-
-[**View dashboard project**](https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard)
-
-</td>
-</tr>
-</table>
+Power BI dashboard exploring **enrollments, course popularity, quiz outcomes and financial metrics** with DAX and interactive filters.
 
 ---
 
