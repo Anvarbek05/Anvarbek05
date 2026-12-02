@@ -22,9 +22,11 @@ I'm a **Software Engineering student at TUIT** (class of 2028), interested in bu
 
 ## 🧰 Technologies & Tools
 
-<div align="center">
 
-![Development Skills](https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github,vscode,excel&theme=dark)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github,vscode&theme=dark" alt="Development Skills" />
+  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" height="48" alt="Microsoft Excel" />
+</div>
 
 **Backend:** Python · FastAPI · JavaScript
 
@@ -32,7 +34,10 @@ I'm a **Software Engineering student at TUIT** (class of 2028), interested in bu
 
 **AI Tools:** ChatGPT · Claude · Gemini
 
-[![ChatGPT](https://img.shields.io/badge/ChatGPT-OpenAI-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com/) [![Claude](https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge)](https://claude.ai/) [![Gemini](https://img.shields.io/badge/Gemini-Google-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
+[![ChatGPT](https://img.shields.io/badge/ChatGPT-OpenAI-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com/)
+[![Claude](https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai/)
+[![Gemini](https://img.shields.io/badge/Gemini-Google-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
+
 
 </div>
 
