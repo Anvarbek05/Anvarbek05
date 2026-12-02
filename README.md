@@ -1,6 +1,12 @@
 <div align="center">
 
-# Hi, I'm Anvarbek 👋
+![Anvarbek developer banner](./banner.svg)
+
+</div>
+
+<div align="center">
+
+### Hi, I'm Anvarbek 👋
 
 ### Software Engineering Student | Python Developer | Data Analytics Enthusiast
 
