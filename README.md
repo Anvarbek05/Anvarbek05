@@ -2,46 +2,33 @@
 
 ![Anvarbek developer banner](./banner.svg)
 
-</div>
+<img src="./assets/animated-intro.svg" width="100%" alt="Animated developer introduction" />
 
-<div align="center">
-
-### Hi, I'm Anvarbek 👋
-
-### Software Engineering Student | Python Developer | Data Analytics Enthusiast
-
-*Building useful software and turning data into meaningful insights.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-Anvarbek05-181717?style=for-the-badge&logo=github)](https://github.com/Anvarbek05)
-[![Nexuz](https://img.shields.io/badge/Explore-Nexuz-2563EB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Anvarbek05/nexuz)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="./assets/developer-id.svg" width="720" alt="Anvarbek developer ID card" />
+[![Nexuz Live](https://img.shields.io/badge/Nexuz-Live_Web_App-1675E8?style=for-the-badge&logo=python&logoColor=white)](https://nexuz-vtcb.onrender.com)
+[![Projects](https://img.shields.io/badge/Projects-Explore_Repositories-102D52?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anvarbek05?tab=repositories)
 
 </div>
 
 ## 👨‍💻 About Me
 
-- 🎓 Software Engineering student at **TUIT** (expected graduation: **2028**).
-- 🛠️ Interested in **backend development, databases, and business intelligence**.
-- 📊 Building practical projects with **Python, SQL, PostgreSQL, and Power BI**.
-- 🌱 Continuously improving my programming and data analysis skills.
-- 🌍 Based in Uzbekistan.
+I'm a **Software Engineering student at TUIT** (class of 2028), interested in building practical applications and exploring business questions through data.
 
-## 🧰 Tech Stack & Tools
+- 🔭 **Building:** web tools and data-driven projects
+- 🧠 **Focus:** Python, SQL, PostgreSQL, Power BI and backend development
+- 📍 **Location:** Uzbekistan
+- 🤝 **Interests:** open-source collaboration and continuous learning
+
+---
+
+## 🧰 Technologies & Tools
 
 <div align="center">
 
-![My Skills](https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github,vscode,linux&theme=dark)
+![Development Skills](https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github,vscode,linux&theme=dark)
 
-**Data & BI:** SQL • PostgreSQL • Power BI • DAX • Power Query • Tableau
+**Backend:** Python · FastAPI · JavaScript
 
-**Backend & Web:** Python • FastAPI • HTML • CSS • JavaScript
+**Data Analytics:** SQL · PostgreSQL · Power BI · DAX · Power Query · Excel · Tableau
 
 </div>
 
@@ -50,32 +37,34 @@
 ## 🚀 Featured Projects
 
 <div align="center">
-
-<a href="https://github.com/Anvarbek05/nexuz"><img src="./assets/nexuz-card.svg" alt="Nexuz project" width="49%" /></a>
-<a href="https://github.com/Anvarbek05/sql_project-1"><img src="./assets/sql-card.svg" alt="Retail Sales SQL Analysis" width="49%" /></a>
-
-<a href="https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard"><img src="./assets/courses-card.svg" alt="Online Professional Courses Power BI Dashboard" width="98%" /></a>
-
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/Anvarbek05/nexuz"><img src="./assets/nexuz-card.svg" width="100%" alt="Nexuz web platform"/></a></td>
+<td width="50%" align="center"><a href="https://github.com/Anvarbek05/sql_project-1"><img src="./assets/sql-card.svg" width="100%" alt="Retail Sales SQL Analysis"/></a></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard"><img src="./assets/courses-card.svg" width="100%" alt="Online Professional Courses Dashboard"/></a></td>
+<td width="50%" align="center"><a href="https://github.com/Anvarbek05/FNP---Excel-Project"><img src="./assets/excel-card.svg" width="100%" alt="Excel Data Analysis project"/></a></td>
+</tr>
+</table>
 </div>
 
-### 🔤 [Nexuz](https://github.com/Anvarbek05/nexuz)
-Multilingual PDF utilities and Uzbek alphabet converter built with **Python, FastAPI and JavaScript**. [Live website](https://nexuz-vtcb.onrender.com).
-
-### 🛒 [Retail Sales SQL Analysis](https://github.com/Anvarbek05/sql_project-1)
-SQL project covering **data cleaning, exploratory analysis and business queries** with PostgreSQL.
-
-### 📊 [Online Professional Courses Dashboard](https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard)
-Power BI dashboard exploring **enrollments, course popularity, quiz outcomes and financial metrics** with DAX and interactive filters.
+| Project | What it demonstrates | Links |
+|:--|:--|:--|
+| **Nexuz** | Multilingual PDF utilities, Uzbek alphabet conversion, FastAPI backend | [Code](https://github.com/Anvarbek05/nexuz) · [Live](https://nexuz-vtcb.onrender.com) |
+| **Retail Sales SQL** | Data cleaning, exploratory analysis and SQL business queries | [Code](https://github.com/Anvarbek05/sql_project-1) |
+| **Online Courses Dashboard** | Power BI, DAX, enrollment trends, quiz and financial analysis | [Dashboard](https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard) |
+| **Excel Data Analysis** | Spreadsheet-based data analysis project | [Repository](https://github.com/Anvarbek05/FNP---Excel-Project) |
 
 ---
 
-## 📈 GitHub Activity
+## 📊 GitHub Activity
 
 <div align="center">
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Anvarbek05&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Anvarbek05&theme=tokyonight&hide_border=true" alt="GitHub streak statistics" />
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Anvarbek05&theme=tokyo-night&hide_border=true)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Anvarbek05&theme=tokyo-night&hide_border=true" width="98%" alt="GitHub contribution activity graph" />
 
 </div>
 
@@ -83,8 +72,8 @@ Power BI dashboard exploring **enrollments, course popularity, quiz outcomes and
 
 <div align="center">
 
-### ✨ Learn. Build. Improve.
+**Build with purpose. Learn by doing. Keep improving.**
 
-*Thanks for visiting my profile!*
+<sub>Thanks for exploring my work.</sub>
 
 </div>
