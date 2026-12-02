@@ -14,7 +14,7 @@
 I'm a **Software Engineering student at TUIT** (class of 2028), interested in building practical applications and exploring business questions through data.
 
 - 🔭 **Building:** web tools and data-driven projects
-- 🧠 **Focus:** Python, SQL, PostgreSQL, Power BI and backend development
+- 🧠 **Focus:** Python, SQL, PostgreSQL, Power BI, Excel and backend development
 - 📍 **Location:** Uzbekistan
 - 🤝 **Interests:** open-source collaboration and continuous learning
 
@@ -64,15 +64,23 @@ I'm a **Software Engineering student at TUIT** (class of 2028), interested in bu
 
 ### Contributions &amp; Coding Momentum
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anvarbek05/Anvarbek05/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anvarbek05/Anvarbek05/output/github-snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/Anvarbek05/Anvarbek05/output/github-snake.svg" alt="Animated GitHub contributions snake based on actual activity" width="98%" />
+</picture>
+
+
+
 <a href="https://github.com/Anvarbek05?tab=overview#user-activity-overview"><img src="./assets/contributions-panel.svg" width="98%" alt="View real contribution calendar on GitHub" /></a>
 
 <a href="https://github.com/Anvarbek05/nexuz/commits/main"><img alt="Nexuz last commit" src="https://img.shields.io/github/last-commit/Anvarbek05/nexuz?style=for-the-badge&label=NEXUZ%20UPDATED&color=248AF0&labelColor=0B1B30" /></a>
 <a href="https://github.com/Anvarbek05/sql_project-1/commits/main"><img alt="SQL project last commit" src="https://img.shields.io/github/last-commit/Anvarbek05/sql_project-1?style=for-the-badge&label=SQL%20UPDATED&color=248AF0&labelColor=0B1B30" /></a>
 <a href="https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard/commits/main"><img alt="Power BI project last commit" src="https://img.shields.io/github/last-commit/Anvarbek05/Online-Professional-Courses-Dashboard?style=for-the-badge&label=POWER%20BI%20UPDATED&color=248AF0&labelColor=0B1B30" /></a>
+<a href="https://github.com/Anvarbek05/FNP---Excel-Project"><img alt="Excel project" src="https://img.shields.io/badge/EXCEL-PROJECT-1F9A69?style=for-the-badge&logo=microsoftexcel&logoColor=white&labelColor=0B1B30" /></a>
 
 </div>
 
-> **Contribution animation:** A daily GitHub Action is configured to generate a dark navy/electric blue snake animation from my real contribution calendar. [View the animation workflow](https://github.com/Anvarbek05/Anvarbek05/actions/workflows/snake.yml). The animation will be added here once the first SVG has been generated successfully.
 
 
 ---
