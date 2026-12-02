@@ -62,9 +62,9 @@ I'm a **Software Engineering student at TUIT** (class of 2028), interested in bu
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Anvarbek05&theme=tokyonight&hide_border=true" alt="GitHub streak statistics" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Anvarbek05&theme=tokyo-night&hide_border=true" width="98%" alt="GitHub contribution activity graph" />
+<a href="https://github.com/Anvarbek05?tab=overview#user-activity-overview">
+  <img src="./assets/contributions-panel.svg" width="98%" alt="Open official GitHub contributions overview" />
+</a>
 
 </div>
 
