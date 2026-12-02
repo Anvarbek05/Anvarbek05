@@ -24,7 +24,7 @@ I'm a **Software Engineering student at TUIT** (class of 2028), interested in bu
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github,vscode&theme=dark" height="48" alt="Development Skills" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftexcel/microsoftexcel-original.svg" height="48" alt="Microsoft Excel" />
+  <img src="./assets/excel-icon.svg" height="48" width="48" alt="Excel spreadsheet icon" />
 </div>
 
 **Backend:** Python · FastAPI · JavaScript
