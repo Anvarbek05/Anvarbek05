@@ -28,7 +28,7 @@ I'm a **Software Engineering student at TUIT** (class of 2028), interested in bu
 
 **Backend:** Python · FastAPI · JavaScript
 
-**Data Analytics:** SQL · PostgreSQL · Power BI · DAX · Power Query · Excel · Tableau
+**Data Analytics:** SQL · PostgreSQL · Power BI · Power Query · Excel · Tableau
 
 </div>
 
