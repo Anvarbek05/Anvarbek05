@@ -59,7 +59,7 @@ I'm a **Software Engineering student at TUIT** (class of 2028), interested in bu
 
 | Project | What it demonstrates | Links |
 |:--|:--|:--|
-| **Nexuz** | Multilingual PDF utilities, Uzbek alphabet conversion, FastAPI backend | [Code](https://github.com/Anvarbek05/nexuz) · [Live](https://nexuz-vtcb.onrender.com) |
+| **Cafe Sales Analytics** | Data Quality Assessment, Data Cleaning, Exploratory Data Analysis, Data Visualization | [Code](https://github.com/Anvarbek05/Cafe-Sales-Analytics.git) |
 | **Retail Sales SQL** | Data cleaning, exploratory analysis and SQL business queries | [Code](https://github.com/Anvarbek05/sql_project-1) |
 | **Online Courses Dashboard** | Power BI, DAX, enrollment trends, quiz and financial analysis | [Dashboard](https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard) |
 | **Excel Data Analysis** | Spreadsheet-based data analysis project | [Repository](https://github.com/Anvarbek05/FNP---Excel-Project) |
