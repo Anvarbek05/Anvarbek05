@@ -47,7 +47,7 @@ I'm a **Software Engineering student at TUIT** (class of 2028), interested in bu
 <div align="center">
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/Anvarbek05/nexuz"><img src="./assets/nexuz-card.svg" width="100%" alt="Nexuz web platform"/></a></td>
+<td width="50%" align="center"><a href="https://github.com/Anvarbek05/Cafe-Sales-Analytics.git"><img src="./assets/nexuz-card.svg" width="100%" alt="Cafe Sales Analytics"/></a></td>
 <td width="50%" align="center"><a href="https://github.com/Anvarbek05/sql_project-1"><img src="./assets/sql-card.svg" width="100%" alt="Retail Sales SQL Analysis"/></a></td>
 </tr>
 <tr>
